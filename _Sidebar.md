@@ -1,12 +1,14 @@
 ## Overview
 * [Home](https://github.com/Elec0/Megastructures/wiki)  
-* [Future Plans](Future-Plans)
+* [Future Plans](wiki/Future-Plans)
 * [Changelog](wiki/Changelog)
 
 ## Blocks
-* [Terminal](Terminal)
-* [Material Teleporter](Material-Teleporter)
-* [Power Tap](Power-Tap)
+* [Terminal](wiki/Terminal)
+* [Material Teleporter](wiki/Material-Teleporter)
+* [Power Tap](wiki/Power-Tap)
 
+## Structures
+* [Dyson Sphere](wiki/Dyson-Sphere
 ## Mechanics
-* [Overview](#)
+* [Overview](wiki/Mechanics-Overview)
