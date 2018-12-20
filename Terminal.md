@@ -1,0 +1,1 @@
+How to use the terminal, which is the main control point for the mod.
