@@ -9,7 +9,7 @@ Why would I make this, you ask? That's a reasonable question. This is my first M
 
 # Getting Started
 Step 1\: Have more materials than you could ever use.  
-Step 2\: Craft the [Terminal](#), [Material Teleporter](#), and [Power Tap](#).
+Step 2\: Craft the [Terminal](wiki/Terminal), [Material Teleporter](wiki/Material-Teleporter), and [Power Tap](wki/Power-Tap).
 
 # Future Plans
 Check out the [Future Plans](#) page to see some of what I have planned for future versions (my plan is to have actual uses for generating this much power, not just filling up Draconic Evolution power cores.)
