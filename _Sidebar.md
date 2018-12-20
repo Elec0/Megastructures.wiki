@@ -1,6 +1,7 @@
 ## Overview
 * [Home](https://github.com/Elec0/Megastructures/wiki)  
 * [Future Plans](Future-Plans)
+* [Changelog](wiki/Changelog
 
 ## Blocks
 * [Terminal](Terminal)
