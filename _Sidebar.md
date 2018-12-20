@@ -9,6 +9,7 @@
 * [Power Tap](wiki/Power-Tap)
 
 ## Structures
-* [Dyson Sphere](wiki/Dyson-Sphere
+* [Dyson Sphere](wiki/Dyson-Sphere)
+
 ## Mechanics
 * [Overview](wiki/Mechanics-Overview)
