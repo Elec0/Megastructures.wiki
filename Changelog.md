@@ -29,3 +29,4 @@
   * Add construction progress section
   * Add structure viewer section
   * Add structure stats view
+  * Add solar system texture generation
