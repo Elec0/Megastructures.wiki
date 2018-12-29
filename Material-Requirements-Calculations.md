@@ -1,0 +1,1 @@
+This is where I'm going to explain/show my work on how I calculate the materials I want for various structures. These values can be changed by changing the config, but these are my recommended defaults.
