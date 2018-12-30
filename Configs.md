@@ -20,8 +20,14 @@ structures {
         ##########################################################################################################
 
         materials {
-            I:"0:ingotIron"=128
-            I:"1:ingotIron"=1000000000
+            I:"0:blockGlass"=10000000
+            I:"0:blockSand"=10000000
+            I:"0:ingotAluminum"=100000000
+            I:"0:ingotCopper"=1000000
+            I:"1:blockGlass"=2147483647
+            I:"1:dustRedstone"=2147483647
+            I:"1:ingotCopper"=2147483647
+            I:"1:ingotIron"=2147483647
         }
 
     }
