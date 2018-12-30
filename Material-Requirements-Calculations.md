@@ -27,8 +27,34 @@ This equates to 0.001 mm. A probably minimum amount of width for a satellite of 
 We'll add 10 iron, redstone, and 5 copper for satellite casing, power, and wiring per satellite.
 
 Multiplying all that out we get 
-* <img src='https://latex.codecogs.com/gif.latex?2.54400%20*%2010%5E%7B16%7D%20*%201000%20%3D%202.544%20*%2010%5E%7B20%7D' /> glass
-* <img src='https://latex.codecogs.com/gif.latex?2.54400%20*%2010%5E%7B16%7D%20*%2010%20%3D%202.544%20*%2010%5E%7B18%7D' /> iron and redstone
-* <img src='https://latex.codecogs.com/gif.latex?2.54400%20*%2010%5E%7B16%7D%20*%205%20%3D%201.272%20*%2010%5E%7B18%7D' /> copper
+* <img src='https://latex.codecogs.com/gif.latex?2.544%20*%2010%5E%7B16%7D%20*%201000%20%3D%202.544%20*%2010%5E%7B20%7D' /> glass
+* <img src='https://latex.codecogs.com/gif.latex?2.544%20*%2010%5E%7B16%7D%20*%2010%20%3D%202.544%20*%2010%5E%7B18%7D' /> iron and redstone
+* <img src='https://latex.codecogs.com/gif.latex?2.544%20*%2010%5E%7B16%7D%20*%205%20%3D%201.272%20*%2010%5E%7B18%7D' /> copper
 
 For fully surrounding the sun in a sphere of mirrors.
+
+Now obviously, these values are *far* beyond the maximum value for an int. TODO: Figure this out.
+
+## Solar Collection Station
+There will be a solar collection station in geosynchronous orbit around the Overworld to collect the sunlight being sent from the swarm and converting it into power.
+[This website](https://news.energysage.com/what-are-solar-panels-made-of-list-of-solar-pv-materials/) gives the following list of components for solar panels:
+* Silicon solar cells
+* Metal frame (typically aluminum)
+* Glass sheet for casing
+* Standard 12V Wire
+* Bus wire
+* Plexiglas
+
+Which I'm going to narrow down to
+* Sand (silicon)
+* Aluminum
+* Glass
+* Copper (wiring)
+
+For now I don't have any real good idea of how large this thing would be or how durable it would have to be to theoretically contain the entire energy output of the sun (I haven't done the thermodynamic calculations yet) but I'm going to bed it needs to be really dense and large.
+
+Therefore, I am going to create values for now based on a theoretical model that's 10km across
+* Sand: 1e7 (10,000,000)
+* Aluminum: 1e8 (100,000,000)
+* Glass: 1e7 (10,000,000)
+* Copper: 1e6 (1,000,000)
