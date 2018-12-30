@@ -33,28 +33,29 @@ Multiplying all that out we get
 
 For fully surrounding the sun in a sphere of mirrors.
 
-Now obviously, these values are *far* beyond the maximum value for an int. TODO: Figure this out.
+Now obviously, these values are *far* beyond the maximum value for an int.
+
+Obviously these 'more realistic' values are entirely too large. Nobody would ever be able to generate over 2 billion of the required resources normally. For the future, values that are this large are actually acceptable, since moon or planet miners are planned, which could easily generate this many resources.
+
+But since those features aren't in place yet, I'm going to decrease all required resources by a factor of 'a fuckload' and set them to the following:
+* 1e8 (100,000,000) glass
+* 1e6 (1,000,000) iron and redstone
+* 5e5 (500,000) copper
+
+I was going to switch the data type from int to long, but then I found out that Forge's annotation configs don't support Long as a primitive for some reason. So it's just gonna stay an int for now.
 
 ## Solar Collection Station
 There will be a solar collection station in geosynchronous orbit around the Overworld to collect the sunlight being sent from the swarm and converting it into power.
-[This website](https://news.energysage.com/what-are-solar-panels-made-of-list-of-solar-pv-materials/) gives the following list of components for solar panels:
-* Silicon solar cells
-* Metal frame (typically aluminum)
-* Glass sheet for casing
-* Standard 12V Wire
-* Bus wire
-* Plexiglas
-
-Which I'm going to narrow down to
+[This website](https://news.energysage.com/what-are-solar-panels-made-of-list-of-solar-pv-materials/) gives a list of solar components that I've narrowed down to:
 * Sand (silicon)
 * Aluminum
 * Glass
 * Copper (wiring)
 
-For now I don't have any real good idea of how large this thing would be or how durable it would have to be to theoretically contain the entire energy output of the sun (I haven't done the thermodynamic calculations yet) but I'm going to bed it needs to be really dense and large.
+For now I don't have any real good idea of how large this thing would be or how durable it would have to be to theoretically contain the entire energy output of the sun (I haven't done the thermodynamic calculations yet) but I'm going to bet it needs to be really dense and large.
 
 Therefore, I am going to create values for now based on a theoretical model that's 10km across
 * Sand: 1e7 (10,000,000)
-* Aluminum: 1e8 (100,000,000)
+* Aluminum: 1e6 (1,000,000)
 * Glass: 1e7 (10,000,000)
 * Copper: 1e6 (1,000,000)
