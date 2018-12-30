@@ -11,5 +11,6 @@
 ## Structures
 * [Dyson Sphere](Dyson-Sphere)
 
-## Mechanics
-* [Overview](Mechanics-Overview)
+## Misc
+* [Mechanics Overview](Mechanics-Overview)
+* [Configs](Configs)
